@@ -1,5 +1,5 @@
 - 👋 Hi, I’m @Akash
-- 👀 I’m interested in Web Development
+- 👀 I’m interested in Everything
 
 
 
